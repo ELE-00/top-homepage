@@ -1,0 +1,510 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+
+
+
+/* ================================== header =================================== */
+
+.wrapper-header{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 4rem;
+    padding-top: 2rem;
+
+    width: 60vw;
+
+}
+
+.header{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center; 
+    overflow: hidden;
+    background: linear-gradient(to bottom right,  rgb(5 155 189) 50%, white 50%);
+    align-self: stretch;
+
+}
+
+
+.header-gridContainer{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+    
+}
+
+
+.picContainer{
+    object-fit: cover;
+    position: relative;
+
+
+}
+
+.name{
+    width: 100%;
+    font-family: 'Playfair Display', serif;
+    text-align: center;
+    color: rgb(255, 255, 255);
+    font-size: 3rem;
+    position: absolute;
+    z-index: 2;
+    bottom: 10px;
+}
+
+
+
+.profilepic{
+    height: 500px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.224);
+    z-index: 1;
+
+}
+
+
+.aboutme{
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    justify-content: space-between;
+    height: 40vh;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.224);
+    padding: 1rem;
+
+
+}
+
+.headersocialsContainer{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 15px;
+}
+
+.sectionHeader{
+    padding-left: 4rem;
+    padding-right: 4rem;
+    font-size: 2rem;
+    font-family: 'Playfair Display', serif;
+
+}
+
+/* ================================== Content Section =================================== */
+
+
+.wrapper-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 4rem;
+    width: 60vw;
+
+}
+
+.sectionHeader{
+    width: 98%;
+}
+
+.content-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 40px;
+   
+}
+
+
+.card {
+    width: 350px;
+    height: 50vh;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.224);
+}
+
+.cardImage-1{
+    height: 250px;
+    background-color: rgb(169, 78, 78);
+    display: flex;  
+    justify-content: center;
+}
+
+.cardImage-2{
+    height: 250px;
+    background-color: rgb(131, 81, 178);
+    display: flex;  
+    justify-content: center;
+}
+
+.cardImage-3{
+    height: 250px;
+    background-color: rgb(110, 179, 91);
+    display: flex;  
+    justify-content: center;
+}
+
+.cardImage-4{
+    height: 250px;
+    background-color: rgb(230, 120, 193);
+    display: flex;  
+    justify-content: center;
+}
+
+.cardImage-5{
+    height: 250px;
+    background-color: rgb(218, 157, 92);
+    display: flex;  
+    justify-content: center;
+}
+
+.cardImage-6{
+    height: 250px;
+    background-color: rgb(92, 176, 218);
+    display: flex;  
+    justify-content: center;
+}
+
+.cardImageText{
+    display: flex;
+    padding: 2rem;
+    color: white;
+    font-size: 2.2rem;
+    font-family: 'Playfair Display', serif;
+    align-items: center;
+    text-align: center;
+
+}
+
+
+
+.cardText{
+    padding-top: 0.5rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+.cardheaderContainer{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+       
+}
+
+
+.cardtextContainer{
+    display: flex;
+    margin: 0;
+    padding: 0;
+    
+}
+
+
+.cardicon{
+    width: 18px;
+    height: 18px;
+    margin-right: 5px;
+}
+
+
+
+/* ================================== Footer =================================== */
+
+
+.wrapper-footer{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 4rem;
+    width: 60vw;
+
+}
+
+
+
+
+.footer{
+    background-color: rgb(5, 155, 189);
+    display: flex;
+    flex-direction: row;
+    align-self: stretch;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.footertextContainer{
+    padding: 4rem;
+
+
+}
+
+.contactContainer{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.contacticon{
+    width: 20px;
+    height: 20px;
+}
+
+.footerpic{
+    height: 37vh;
+}
+
+.footertext{
+    color: white;
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+    padding-right: 8rem;
+}
+
+
+.socialsContainer{
+    display: grid;
+    grid-template-columns: 0.5fr 0.5fr 0.5fr 2fr;
+    height: 5vh;
+    padding-top: 15px;
+}
+
+svg{
+    width: 25px;
+    height: 25px;   
+}
+
+.contacttext{
+    color: white;
+    font-size: 0.9rem;
+    margin: 0.5rem;
+}
+
+h1{
+    font-size: 2.2rem; 
+    font-family: 'Playfair Display', serif;
+    font-weight: normal;
+    margin-bottom: 15px;
+
+}
+
+h2{
+    font-size: 2rem; 
+    color: white; 
+    font-family: 'Playfair Display', serif;
+    font-weight: normal;
+    margin-top: 0px;
+    margin-bottom: 10px;
+
+}
+
+h3{
+    font-size: 1.1rem; 
+    font-family: 'Playfair Display', serif;
+    font-weight: normal;
+    margin-top: 0px;
+    margin-bottom: 0px;
+
+}
+
+h4{
+    font-size: 1rem; 
+    font-weight: normal;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    color: rgb(123, 123, 123); 
+    line-height: 1.5rem;
+
+}
+
+p{
+    font-size: 0.75rem; 
+    color: rgb(123, 123, 123); 
+    margin-top: 10px;  
+}
+
+
+@media (max-width: 640px) {
+
+
+.wrapper-header{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 5rem;
+    padding-top: 2rem;
+    padding-bottom: 0;
+    width: 60vw;
+
+}
+
+.wrapper-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 5rem;
+    width: 60vw;
+
+}
+
+.wrapper-footer{
+    display: flex;
+    flex-direction: column;
+    padding-left: 5rem;
+    padding-right: 5rem;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+
+h1{
+    font-size: 2.2rem; 
+    font-family: 'Playfair Display', serif;
+    font-weight: normal;
+    margin-bottom: 15px;
+    text-align: center;
+
+}
+
+h2{
+    font-size: 2.5rem; 
+    color: white; 
+    font-family: 'Playfair Display', serif;
+    font-weight: normal;
+    margin-top: 0px;
+    margin-bottom: 10px;
+    text-align: center;
+
+}
+
+
+
+.header{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center; 
+    overflow: hidden;
+    background: linear-gradient(150deg, rgb(5 155 189) 50%, white 50%);
+
+}
+
+.header-gridContainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    
+}
+
+.aboutme{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 30vh;
+    width: 85vw;
+    box-shadow: none;
+    padding: 1rem;
+    background-color: rgba(240, 248, 255, 0);
+
+    
+
+
+}
+
+.sectionHeader{
+    width: 100%;
+    text-align: center;
+
+}
+
+.content-grid{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+   
+}
+
+
+
+
+.footerpic{
+    height: 37vh;
+}
+
+
+
+.footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+
+}
+
+.footertextContainer{
+    padding: 1rem;
+    width: 90vw;
+
+
+}
+
+}
+
+
+@media (min-width: 641px) and (max-width: 1024px) {
+
+.wrapper-header{
+    width: 80vw;
+
+}
+
+.wrapper-content{
+    width: 80vw;
+
+}
+
+.wrapper-footer{
+    width: 80vw;
+
+}
+
+
+
+.content-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+   
+}
+
+
+
+
+.footerpic{
+    height: 30vh;
+}
+
+
+.footertextContainer{
+    padding: 1rem;
+    width: 100vw;
+
+}
+
+}
