@@ -1,1 +1,2 @@
-# top-homepage
+# Homepage
+Homepage project from The Odin Project.
